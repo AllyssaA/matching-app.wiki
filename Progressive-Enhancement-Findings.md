@@ -1,6 +1,6 @@
 # Front-end Week 1: Progressive Enhancement Findings
 
-Progressive Enhancement is een methodologie waarmee webdevelopers zich kunnen concentreren op het bouwen van de best mogelijke websites. Progressive Enhancement (PE) is het principe van beginnen met een basis en vervolgens verbeteringen toevoegen als je weet dat bepaalde user-agents de verbeterde ervaring aankunnen. 
+Progressive Enhancement is een methode waarmee webdevelopers zich kunnen concentreren op het bouwen van de best mogelijke websites. Progressive Enhancement (PE) is het principe van beginnen met een basis en vervolgens verbeteringen toevoegen als je weet dat bepaalde user-agents de verbeterde ervaring aankunnen. 
 
 PE past goed bij het principe van “Release early, release often.” Door te beginnen met een sterke basis, ben je in staat projecten los te laten die werken en je vervolgens te concentreren op het toevoegen van toeters en bellen op een geschikter moment.
 
