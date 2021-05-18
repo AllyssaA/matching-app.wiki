@@ -48,5 +48,5 @@ console.log(naam); // 'Allyssa'
 ```
 
 ## Bronnen
-Pavlutin, D. (2020, April 24). A Simple Explanation of Scope in JavaScript. Dmitri Pavlutin Blog. https://dmitripavlutin.com/javascript-scope/#3-function-scope
+Pavlutin, D. (2020, April 24). A Simple Explanation of Scope in JavaScript. Dmitri Pavlutin Blog. Geraadpleegd op 30 april 2021, van https://dmitripavlutin.com/javascript-scope/#3-function-scope
 
