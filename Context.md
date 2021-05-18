@@ -94,3 +94,10 @@ bound();
 ```
 
 Door object te binden aan myFunc, zal `this` gelijk zijn aan het argument dat is doorgegeven.
+
+
+## Bronnen
+Witkowski, M. (2020, January 16). The many faces of `this` in javascript - Pragmatists. Medium. Geraadpleegd op 08 mei 2021, van https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e
+
+Ahmed, H. (2019, July 8). Understanding Scope in JavaScript. Geraadpleegd op 08 mei 2021, van https://scotch.io/tutorials/understanding-scope-in-javascript
+
