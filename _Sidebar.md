@@ -13,3 +13,4 @@
 * [Scope](https://github.com/AllyssaA/matching-app/wiki/Scope)
 * [Context](https://github.com/AllyssaA/matching-app/wiki/Context)
 * [Hoisting](https://github.com/AllyssaA/matching-app/wiki/Hoisting)
+* [Closures](https://github.com/AllyssaA/matching-app/wiki/Closures)
