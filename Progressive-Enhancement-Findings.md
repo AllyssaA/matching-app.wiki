@@ -4,14 +4,7 @@ Progressive Enhancement is een methode waarmee webdevelopers zich concentreren o
 
 PE past goed bij het principe van “Release early, release often.” Door te beginnen met een sterke basis, ben je in staat projecten los te laten die werken en je vervolgens te concentreren op het toevoegen van toeters en bellen op een geschikter moment.
 
-Toepassen:
-
-1. De eerste laag is semantisch HTML. Hierdoor kunnen tekstgebaseerde, spraakgebaseerde, verouderde en gerobotiseerde user-agents correct door de inhoud van uw website navigeren.
-2. De tweede laag is CSS. Hierdoor kunnen visuele user-agents de visuele weergave van de inhoud van een website weergeven of wijzigen.
-3. De derde laag is JavaScript. Hierdoor kunnen user-agents die het kunnen gebruiken, de gebruikers verbeterde bruikbaarheid bieden.
-
-
-Kernprincipes
+## Kernprincipes
 
 - Basisinhoud moet toegankelijk zijn voor alle webbrowsers.
 - De basisfunctionaliteit moet toegankelijk zijn voor alle webbrowsers.
@@ -19,6 +12,12 @@ Kernprincipes
 - Verbeterde lay-out wordt geleverd door extern gekoppelde CSS.
 - Verbeterd gedrag wordt geleverd door onopvallend, extern gekoppeld JavaScript.
 - De voorkeuren van de webbrowser van de eindgebruiker worden gerespecteerd.
+
+## Hoe toe te passen?
+
+1. De eerste laag is semantisch HTML. Hierdoor kunnen tekstgebaseerde, spraakgebaseerde, verouderde en gerobotiseerde user-agents correct door de inhoud van uw website navigeren.
+2. De tweede laag is CSS. Hierdoor kunnen visuele user-agents de visuele weergave van de inhoud van een website weergeven of wijzigen.
+3. De derde laag is JavaScript. Hierdoor kunnen user-agents die het kunnen gebruiken, de gebruikers verbeterde bruikbaarheid bieden.
 
 
 ## Bronnen
