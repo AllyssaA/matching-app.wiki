@@ -6,6 +6,7 @@
 
 # Configuration
 * [Text Editor](https://github.com/AllyssaA/matching-app/wiki/Text-Editor)
+* [Command Line](https://github.com/AllyssaA/matching-app/wiki/Command-Line)
 
 # Server-side
 * [Templating engine](https://github.com/AllyssaA/matching-app/wiki/Templating-engine)
