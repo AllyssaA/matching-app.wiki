@@ -5,6 +5,7 @@
 * [Wireframes](https://github.com/AllyssaA/matching-app/wiki/Wireframes)
 
 # Configuration
+* [Text Editor](https://github.com/AllyssaA/matching-app/wiki/Text-Editor)
 
 # Server-side
 * [Templating engine](https://github.com/AllyssaA/matching-app/wiki/Templating-engine)
