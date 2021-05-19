@@ -4,9 +4,8 @@
 * [Requirements](https://github.com/AllyssaA/matching-app/wiki/Requirements-List)
 * [Wireframes](https://github.com/AllyssaA/matching-app/wiki/Wireframes)
 
-
-# Research
-
+# Server-side
+* [Templating engine](https://github.com/AllyssaA/matching-app/wiki/Templating-engine)
 
 # Front-end
 * [Progressive Enhancement Findings](https://github.com/AllyssaA/matching-app/wiki/Progressive-Enhancement-Findings)
