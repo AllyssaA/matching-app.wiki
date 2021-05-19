@@ -18,3 +18,5 @@
 * [Context](https://github.com/AllyssaA/matching-app/wiki/Context)
 * [Hoisting](https://github.com/AllyssaA/matching-app/wiki/Hoisting)
 * [Closures](https://github.com/AllyssaA/matching-app/wiki/Closures)
+* [Codeplan](https://github.com/AllyssaA/matching-app/wiki/Codeplan)
+
