@@ -1,5 +1,6 @@
 ## Git 
-Git is een gratis open source version control systeem. Door Git te gebruiken heb je controle over verschillende versies van je eigen project en kan je altijd terug gaan naar een vorige versie.
+Git is een gratis open source version control systeem. Door Git te gebruiken heb je controle over verschillende versies van je eigen project en kan je altijd terug gaan naar een vorige versie. De doelstellingen zijn onder meer snelheid, gegevensintegriteit en ondersteuning voor gedistribueerde non-linear workflows.
+
 Om git onder de knie te krijgen heb ik de theorie doorgenomen. Ik heb ook de interactieve CLI tutorial doorgelopen, heeft een tijdje geduurd om dit voor elkaar te krijgen maar het is mij uiteindelijk gelukt,  code: QWxseXNzYUEK. Daarna heb ik een nieuwe repository gemaakt op GitHub voor matching-app.
 
 ## Git commands
