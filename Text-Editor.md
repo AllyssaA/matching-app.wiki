@@ -10,7 +10,7 @@ Atom is een gratis open-source, "hackable" text editor dat wordt ondersteund voo
 ## VSCode
 Visual Studio Code is een source-code editor developed door Microsoft. Source control feature is ingebouwd in VSCode. VSCode kan worden gebruikt met vele programmeer talen waaronder Java, JavaScript, Go, Node.js, Python en C++. Het is gebasseerd op het Electron framework dat wordt gebruikt om Node.js web applications te ontwikkelen die draaien op de Blink layout engine.
 
-### Gekozen Text editor
+# Gekozen Text editor
 Ik heb ervoor gekozen om gebruik te maken van VSCode, sinds mijn korte stage maak ik hier gebruik van. Brackets en Atom heb ik voorheen ook gebruikt. Sinds ik vaker gebruik maak van de terminal vond ik het handig om het al ingebouwd te hebben en hierdoor hoef ik niet een extra package of plugin te installeren om gebruik te kunnen maken van de terminal.
 
 ## Bronnen
