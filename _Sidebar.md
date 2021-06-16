@@ -8,6 +8,7 @@
 * [Text Editor](https://github.com/AllyssaA/matching-app/wiki/Text-Editor)
 * [Command Line](https://github.com/AllyssaA/matching-app/wiki/Command-Line)
 * [Coding Standards](https://github.com/AllyssaA/matching-app/wiki/standards)
+* [Linters](https://github.com/AllyssaA/matching-app/wiki/Linters)
 
 # Server-side
 * [Templating engine](https://github.com/AllyssaA/matching-app/wiki/Templating-engine)
