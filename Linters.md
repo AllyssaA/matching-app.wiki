@@ -15,6 +15,12 @@ Deze linter checkt je code op syntax errors en geeft deze terug. JSLint kijkt na
 ## JSHint
 JSHint is een command line executeable en de JavaScript API biedt manieren om verdacht gebruik in programma's die in Javascript geschreven zijn te markeren. Het is een tool die fouten of mogelijke problemen in JavaScript code vindt. JSHint is configureerbaar en beschikbaar via NPM. Voor het gebruiken van deze linter moet je altijd combineren met unit en functionele tests en met code review.
 
+# Conslusie
+Voor het produceren van mijn code heb ik uiteindelijk alleen ESLint gebruikt. Ik meerdere linters geprobeerd te gebruiken maar doordat ik vaak issues had met mijn package.json heb ik uiteindelijk alleen ESLint gebruikt.   
+
+![eslint](https://i.imgur.com/hQ3O3V4.png)
+
+In deze screenshot ben ik een semicolon vergeten, waardoor ESlint doormiddel van de rode lijntjes laat weten dat ik iets mis. Door ESlint te gebruiken, is mijn code consistenter geworden. 
 
 
 ## Bronnen
