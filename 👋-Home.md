@@ -1,4 +1,4 @@
-Welkom op bij mijn Boek Matching App wiki!
+👋 Welkom op bij mijn Boek Matching App wiki!
 
 Hierin vind je het proces van mijn project Matching App voor Blok Tech. In deze wiki leg ik het proces vast en wat ik allemaal heb geleerd en onderzocht. 
 
